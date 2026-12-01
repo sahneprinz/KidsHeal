@@ -25,7 +25,7 @@
   The old TOOLTIP-strata catcher frame was removed - it swallowed drops.
 ]]
 
-local ADDON_VERSION = "1.6.0"
+local ADDON_VERSION = "1.6.1"
 
 local DEFAULTS = {
   barWidth = 120,
@@ -683,6 +683,7 @@ local IMPORTANT_BUFFS = {
   ["Regrowth"] = true, ["Nachwachsen"] = true,
   ["Wild Growth"] = true, ["Wildwuchs"] = true,
   ["Ironbark"] = true, ["Eisenrinde"] = true,
+  ["Lifebloom"] = true, ["Blühendes Leben"] = true,
   -- Shaman
   ["Riptide"] = true, ["Springflut"] = true,
   ["Earth Shield"] = true, ["Erdschild"] = true,
